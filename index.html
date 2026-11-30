@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="600">
+<meta name="robots" content="noindex, nofollow">
+<title>Monitores de precios</title>
+<style>
+:root { --bg:#f7f7f5; --card:#ffffff; --fg:#1c1c1a; --muted:#6b6b66; --line:#e3e3de; --link:#0b5cad;
+  --ok:#17723a; --over:#a3400b; --best:#e8f3ea; --tag:#ececE6; }
+@media (prefers-color-scheme: dark) { :root { --bg:#161615; --card:#1f1f1d; --fg:#ececea; --muted:#9a9a94;
+  --line:#33332f; --link:#7db7f0; --ok:#6fcf8e; --over:#f0a36b; --best:#1e3324; --tag:#2c2c29; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+main { max-width:1180px; margin:0 auto; padding:24px 16px 48px; }
+h1 { font-size:24px; margin:0 0 4px; }
+h2 { font-size:17px; margin:32px 0 8px; }
+p { margin:4px 0; }
+nav { margin:0 0 12px; font-size:14px; }
+.muted { color:var(--muted); font-size:13px; font-weight:400; }
+.warn { color:var(--over); }
+.wrap { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:10px; }
+table { border-collapse:collapse; width:100%; }
+th, td { padding:10px 12px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
+thead th { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); white-space:nowrap; }
+tbody tr:last-child th, tbody tr:last-child td { border-bottom:0; }
+tbody th { white-space:nowrap; }
+.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.ok { color:var(--ok); font-weight:600; }
+.over { color:var(--over); }
+.best { background:var(--best); }
+.tag { display:inline-block; font-size:11px; padding:1px 6px; border-radius:999px; background:var(--tag); color:var(--muted); vertical-align:middle; }
+.ok-tag { color:var(--ok); }
+a { color:var(--link); text-decoration:none; }
+a:hover { text-decoration:underline; }
+.spark { color:var(--muted); display:block; }
+.sparkcell { vertical-align:middle; }
+.bar { height:8px; min-width:140px; background:var(--tag); border-radius:999px; overflow:hidden; margin:4px 0 4px; }
+.bar span { display:block; height:100%; background:var(--ok); border-radius:999px; }
+.barcell { min-width:170px; }
+.cards { display:grid; gap:16px; grid-template-columns:repeat(auto-fit, minmax(min(100%, 340px), 1fr)); align-items:start; margin-top:16px; }
+.cardbox { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; min-width:0; }
+.cardbox h2 { margin:0 0 4px; }
+.cardbox table { margin-top:8px; }
+.cardbox th, .cardbox td { padding:6px 8px 6px 0; }
+.cardbox th:last-child, .cardbox td:last-child { padding-right:0; }
+.cardbox tbody th { white-space:normal; font-weight:600; }
+.cardbox thead th { white-space:normal; }
+.cardbox .tag { display:block; width:max-content; margin-left:auto; }
+.guia { display:grid; gap:12px; grid-template-columns:repeat(auto-fit, minmax(min(100%, 260px), 1fr)); margin:8px 0 0; }
+.guia div { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:14px; }
+.guia strong { display:block; margin-bottom:2px; }
+.fichas tbody th { white-space:normal; min-width:170px; }
+.fichas th, .fichas td { padding:10px 8px; }
+.fichas .num { white-space:normal; }
+.fichas .num strong { white-space:nowrap; }
+.fichas .spark { width:90px; }
+tr.grupo th { background:var(--tag); color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.04em; padding:6px 12px; }
+.cardbox tr.grupo th, .cardbox tr.grupo th:last-child { padding:4px 8px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Monitores de precios</h1>
+<p class="muted">Precio comprable más bajo de cada producto según las ejecuciones automáticas. No son mínimos históricos del mercado,
+sino lo que han visto estos monitores. Página generada el 30 nov 09:13.</p>
+<div class="cards"><section class="cardbox"><h2><a href="gpu/">Tarjetas gráficas</a></h2><p class="muted">Última ejecución: 30 nov 09:13 · 346 registros</p><table><thead><tr><th>Modelo</th><th class="num">Ahora</th><th class="num">Mínimo visto</th></tr></thead><tbody><tr><th scope="row">RTX 5080 16 GB</th><td class="num"><strong>1.999,99 €</strong></td><td class="num muted">1.695,57 €</td></tr><tr><th scope="row">RTX 5070 Ti 16 GB</th><td class="num"><strong>1.585,90 €</strong></td><td class="num muted">1.299,95 €</td></tr><tr><th scope="row">RTX 5070 12 GB</th><td class="num"><strong>915,34 €</strong></td><td class="num muted">912,47 €</td></tr><tr><th scope="row">RTX 5060 Ti 16 GB</th><td class="num"><strong>859,99 €</strong></td><td class="num muted">699,95 €</td></tr><tr><th scope="row">RX 9070 XT 16 GB</th><td class="num"><strong>999,99 €</strong></td><td class="num muted">865,95 €</td></tr><tr><th scope="row">RX 9070 16 GB</th><td class="num"><strong>899,99 €</strong></td><td class="num muted">763,95 €</td></tr><tr><th scope="row">RX 9070 GRE 12 GB</th><td class="num"><strong>749,95 €</strong></td><td class="num muted">699,95 €</td></tr></tbody></table><p><a href="gpu/">Ver detalle →</a></p></section><section class="cardbox"><h2><a href="pixel/">Pixel 11 Pro y 10 Pro</a></h2><p class="muted">Última ejecución: 30 nov 06:52 · 91 registros</p><table><thead><tr><th>Modelo</th><th class="num">Ahora</th><th class="num">Mínimo visto</th></tr></thead><tbody><tr><th scope="row">Pixel 11 Pro 256 GB</th><td class="num"><strong>885,20 €</strong> <span class="tag ok-tag">mínimo</span></td><td class="num muted">885,20 €</td></tr><tr><th scope="row">Pixel 11 Pro 512 GB</th><td class="num"><strong>1.005,20 €</strong></td><td class="num muted">917,99 €</td></tr><tr><th scope="row">Pixel 11 Pro 1 TB</th><td class="num"><strong>1.259,00 €</strong></td><td class="num muted">1.197,95 €</td></tr><tr><th scope="row">Pixel 10 Pro 128 GB</th><td class="num"><strong>749,00 €</strong></td><td class="num muted">684,00 €</td></tr><tr><th scope="row">Pixel 10 Pro 256 GB</th><td class="num"><strong>999,00 €</strong> <span class="tag ok-tag">mínimo</span></td><td class="num muted">999,00 €</td></tr><tr><th scope="row">Pixel 10 Pro 512 GB</th><td class="num"><strong>1.162,70 €</strong> <span class="tag ok-tag">mínimo</span></td><td class="num muted">1.162,70 €</td></tr><tr><th scope="row">Pixel 10 Pro 1 TB</th><td class="num"><strong>1.239,00 €</strong> <span class="tag ok-tag">mínimo</span></td><td class="num muted">1.239,00 €</td></tr></tbody></table><p><a href="pixel/">Ver detalle →</a></p></section><section class="cardbox"><h2><a href="xiaomi/">Xiaomi 18 Pro Max</a></h2><p class="muted">Última ejecución: 30 nov 07:57 · 26 registros</p><table><thead><tr><th>Modelo</th><th class="num">Ahora</th><th class="num">Mínimo visto</th></tr></thead><tbody><tr><th scope="row">Xiaomi 18 Pro Max 12 GB + 256 GB</th><td class="num"><strong>1.599,99 €</strong> <span class="tag ok-tag">mínimo</span></td><td class="num muted">1.599,99 €</td></tr><tr><th scope="row">Xiaomi 18 Pro Max 12 GB + 512 GB</th><td class="num"><strong>1.499,00 €</strong> <span class="tag ok-tag">mínimo</span></td><td class="num muted">1.499,00 €</td></tr></tbody></table><p><a href="xiaomi/">Ver detalle →</a></p></section><section class="cardbox"><h2><a href="vivo/">vivo X500 Pro Max</a></h2><p class="muted">Última ejecución: 30 nov 08:43 · 26 registros</p><table><thead><tr><th>Modelo</th><th class="num">Ahora</th><th class="num">Mínimo visto</th></tr></thead><tbody><tr><th scope="row">vivo X500 Pro Max 12 GB + 256 GB</th><td class="num"><strong>1.419,99 €</strong> <span class="tag ok-tag">mínimo</span></td><td class="num muted">1.419,99 €</td></tr><tr><th scope="row">vivo X500 Pro Max 12 GB + 512 GB</th><td class="num"><strong>1.579,00 €</strong></td><td class="num muted">1.499,00 €</td></tr><tr><th scope="row">vivo X500 Pro Max 1 TB (solo con kit de creador)</th><td class="num"><strong>1.899,00 €</strong> <span class="tag ok-tag">mínimo</span></td><td class="num muted">1.899,00 €</td></tr></tbody></table><p><a href="vivo/">Ver detalle →</a></p></section><section class="cardbox"><h2><a href="oppo/">OPPO Find X10 Pro Max</a></h2><p class="muted">Última ejecución: 30 nov 07:10 · 24 registros</p><table><thead><tr><th>Modelo</th><th class="num">Ahora</th><th class="num">Mínimo visto</th></tr></thead><tbody><tr><th scope="row">OPPO Find X10 Pro Max 12 GB + 512 GB</th><td class="num"><strong>1.611,91 €</strong> <span class="tag ok-tag">mínimo</span></td><td class="num muted">1.611,91 €</td></tr></tbody></table><p><a href="oppo/">Ver detalle →</a></p></section></div>
+</main>
+</body>
+</html>
