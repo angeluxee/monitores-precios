@@ -1,0 +1,29 @@
+{
+ "name": "A tiro",
+ "short_name": "A tiro",
+ "description": "Comparadores de precios personales: lo que está a tiro y lo que ha cambiado.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F1F3F6",
+ "theme_color": "#131C2B",
+ "lang": "es",
+ "icons": [
+  {
+   "src": "icono-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icono.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
