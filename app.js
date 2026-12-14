@@ -116,6 +116,22 @@
   });
   todos("[data-cuenta-recientes]").forEach(function (el) { el.textContent = doc.querySelectorAll(".es-reciente").length; });
 
+  /* --- calendario de vuelos: el primer toque en un día enseña sus fechas; el enlace queda al lado */
+  todos("[data-calor]").forEach(function (cal) {
+    var detalle = cal.parentNode.querySelector("[data-dia-detalle]");
+    cal.addEventListener("click", function (ev) {
+      var a = ev.target.closest ? ev.target.closest("a.dia") : null;
+      if (!a || !detalle) return;
+      ev.preventDefault();
+      todos("a.dia.elegido", cal).forEach(function (x) { x.classList.remove("elegido"); });
+      a.classList.add("elegido");
+      detalle.textContent = a.getAttribute("data-texto") + " · ";
+      var enlace = doc.createElement("a");
+      enlace.href = a.href; enlace.target = "_blank"; enlace.rel = "noopener noreferrer"; enlace.textContent = "Buscar en Iberia →";
+      detalle.appendChild(enlace);
+    });
+  });
+
   /* --- tema claro u oscuro */
   todos(".tema").forEach(function (b) {
     b.addEventListener("click", function () {
