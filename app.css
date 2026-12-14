@@ -316,6 +316,8 @@ details.plegable > .nota { margin:4px 0 12px; }
 .contraste.c-peor { background:var(--sube-suave); } .contraste.c-mejor { background:var(--baja-suave); }
 .estrellas { color:var(--diana-tinta); letter-spacing:1px; white-space:nowrap; } .estrellas i { font-style:normal; color:var(--linea); }
 .meses-t td.oro strong { color:var(--diana-tinta); }
+.meses-t td.g-mejor strong { color:var(--baja); }
+.meses-t .ahorro { display:block; font-size:12.5px; font-weight:700; color:var(--baja); }
 .meses-t td, .meses-t th { padding:7px 10px; }
 .calor-bloque { padding:16px; background:var(--sup); border:1px solid var(--linea); border-radius:var(--radio); box-shadow:var(--sombra); }
 .calor-bloque > .nota { margin:4px 0 6px; max-width:90ch; }
